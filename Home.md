@@ -17,7 +17,7 @@
 ## 快速开始
 
 1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（油猴）扩展
-2. 点击安装最新版脚本：[v5.1](https://github.com/subvol/bilibili-comment-filter/blob/main/v5.1/v5.1.user.js)
+2. 点击安装最新版脚本：[v5.1](https://github.com/subvol/bilibili-comment-filter/releases/latest)
 3. 打开任意 B 站视频页，左侧会出现粉色圆形悬浮按钮，点击即可打开设置面板
 
 > 支持页面：视频页（`/video/`）、番剧页（`/bangumi/`）、动态页（`t.bilibili.com`）
